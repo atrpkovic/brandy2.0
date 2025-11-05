@@ -1,0 +1,24 @@
+# ---- Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+venv/
+.env
+.env.*
+
+# ---- Playwright / run artifacts
+.pplx_profile/
+playwright-report/
+test-results/
+*.png
+*.html
+
+# ---- App outputs
+*.csv
+*.jsonl
+logs/
+debug/
+.tmp/
