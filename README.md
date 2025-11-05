@@ -1,0 +1,1 @@
+This tool uses a 2-fold method to analyze brand-related LLM sentiment by sending a list of prompts and then collecting the LLM answers, and analyzing the sentiment of those answers using hyperbolic+Llama3
